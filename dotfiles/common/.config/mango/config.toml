@@ -1,0 +1,36 @@
+# Variables
+var = term, kitty
+var = fileman, thunar
+var = webbrowser, vivaldi
+var = musicplayer, psysonic
+var = applauncher, dms ipc call launcher open
+var = screenlocker, dms ipc call lock lock
+var = powermenu, dms ipc call powermenu open
+
+# Input & Behavior
+numlock_on = 1
+xkb_rules_layout = fr
+sloppy_focus = 0
+warp_cursor = 0
+
+# Visual
+border_radius = 8
+unfocused_opacity = 0.95
+border_px = 2
+gap_inner_vertical = 4
+gap_inner_horizontal = 4
+gap_outer_vertical = 4
+gap_outer_horizontal = 4
+
+animations = 1
+animation_type_open = zoom
+animation_type_close = zoom
+tag_animation_direction = 0
+
+# Startup
+exec_once = dms run
+
+# Modules
+source = ./keybinds.toml
+source = ./tag.toml
+source = ./windowrules.toml
