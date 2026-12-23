@@ -15,7 +15,7 @@ binds {
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+Q hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
-    Mod+R hotkey-overlay-title="Run an Application: rofi" { spawn-sh "rofi -show drun -show-icons"; }
+    Mod+R hotkey-overlay-title="Run an Application: rofi" { spawn-sh "dms ipc launcher open"; }
     // Mod+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
@@ -266,7 +266,7 @@ binds {
     Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 
     // The quit action will show a confirmation dialog to avoid accidental exits.
-    Mod+M {spawn-sh "rofi -show p -modi p:/hdd/bin/rofi-power-menu -show-icons ";}
+    Mod+M {spawn-sh "dms ipc powermenu open";}
     Mod+Shift+M { quit; }
 
     // Powers off the monitors. To turn them back on, do any input like
