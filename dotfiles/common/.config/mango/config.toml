@@ -32,5 +32,5 @@ exec_once = dms run
 
 # Modules
 source = ./keybinds.toml
-source = ./tag.toml
+source = ./tags.toml
 source = ./windowrules.toml
